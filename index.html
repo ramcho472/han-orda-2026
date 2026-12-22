@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Гәп және Жаңа жылдық кездесу — шақыру</title>
+<meta name="description" content="Күнгей көшесінің асыл ханымдары! 26 желтоқсан күні гәп және Жаңа жылдық кездесуге шақырамыз.">
+<meta name="theme-color" content="#06241B">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="kk_KZ">
+<meta property="og:title" content="Гәп және Жаңа жылдық кездесу">
+<meta property="og:description" content="26 желтоқсан 2026 жыл • «Han Orda» мейрамханасы, Жетісай қаласы">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='18' r='11' fill='%23D4AF37'/%3E%3Crect x='13' y='3' width='6' height='5' rx='1' fill='%23F3E5AB'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Montserrat:wght@400;500;600;700&display=swap&subset=cyrillic,cyrillic-ext" rel="stylesheet">
+<style>
+:root{
+  --gold:#D4AF37;
+  --gold-light:#F3E5AB;
+  --gold-dark:#AA8024;
+  --cream:#F9F6EE;
+  --emerald:#06241B;
+  --line:rgba(212,175,55,.35);
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Montserrat',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:#051B14}
+html,body{overflow-x:hidden}
+body{font-family:var(--sans);color:var(--cream);line-height:1.7;min-height:100vh;-webkit-font-smoothing:antialiased}
+/* фон отдельным слоем: background-attachment:fixed не работает в iOS Safari */
+body::before{
+  content:"";position:fixed;top:0;right:0;bottom:0;left:0;z-index:-1;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(212,175,55,.14),transparent 55%),
+    linear-gradient(180deg,#06241B 0%,#0B382A 50%,#051B14 100%);
+}
+svg{display:block}
+
+.snow{position:fixed;top:0;right:0;bottom:0;left:0;overflow:hidden;pointer-events:none;z-index:5}
+.flake{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:fall linear infinite;will-change:transform}
+@keyframes fall{
+  0%{transform:translate3d(0,0,0)}
+  50%{transform:translate3d(var(--drift),55vh,0)}
+  100%{transform:translate3d(0,110vh,0)}
+}
+
+.page{width:100%;max-width:540px;margin:0 auto;padding:0 16px calc(32px + env(safe-area-inset-bottom));text-align:center}
+
+.decor{margin:0 -16px;pointer-events:none}
+.decor svg{width:100%;height:auto;overflow:hidden}
+.ball{animation:sway 5s ease-in-out infinite alternate}
+.ball:nth-of-type(2){animation-duration:6.2s;animation-delay:-2s}
+.ball:nth-of-type(3){animation-duration:5.6s;animation-delay:-4s}
+.ball:nth-of-type(4){animation-duration:4.6s;animation-delay:-1s}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+
+.ornament{width:100%;max-width:300px;height:auto;margin:0 auto;pointer-events:none}
+
+.hero{padding:8px 0 16px}
+.badge{display:inline-block;margin:20px 0 22px;padding:7px 18px;border:1px solid var(--line);border-radius:40px;background:rgba(212,175,55,.1);color:var(--gold-light);font-size:12px;font-weight:600;letter-spacing:.18em;white-space:nowrap}
+.greeting{font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(21px,6vw,27px);line-height:1.35;color:var(--gold-light);margin-bottom:14px}
+h1{
+  font-family:var(--serif);font-weight:700;font-size:clamp(38px,12vw,58px);line-height:1.08;margin-bottom:22px;padding-bottom:4px;
+  color:var(--gold);
+}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  h1{
+    background:linear-gradient(100deg,#AA8024 0%,#D4AF37 25%,#FFF6CF 45%,#D4AF37 65%,#AA8024 100%);
+    background-size:220% auto;
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;color:transparent;
+    animation:gleam 6s linear infinite;
+  }
+}
+@keyframes gleam{from{background-position:220% 0}to{background-position:0 0}}
+.invite p{font-size:clamp(14px,3.9vw,15.5px);max-width:460px;margin:0 auto 14px}
+
+.card{
+  margin-top:26px;padding:26px 18px;border-radius:22px;
+  background:rgba(255,255,255,.06);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border:1px solid var(--line);
+  box-shadow:0 14px 40px rgba(0,0,0,.25);
+}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(23px,6.6vw,30px);line-height:1.25;color:var(--gold-light);margin-bottom:18px}
+
+.timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.unit{padding:12px 2px 10px;border:1px solid var(--line);border-radius:14px;background:rgba(4,24,17,.55)}
+.num{display:block;font-weight:600;font-size:clamp(22px,7.5vw,34px);line-height:1.2;color:var(--gold-light);font-variant-numeric:tabular-nums}
+.label{display:block;font-size:clamp(10px,2.9vw,12px);font-weight:500;opacity:.85}
+.started{font-family:var(--serif);font-style:italic;font-weight:700;font-size:clamp(26px,8vw,34px);line-height:1.25;color:var(--gold-light)}
+[hidden]{display:none !important}
+
+.details{list-style:none;text-align:left;margin-bottom:22px}
+.details li{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid rgba(212,175,55,.18)}
+.details li:last-child{border-bottom:0}
+.icon{flex:0 0 44px;height:44px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.icon svg{width:22px;height:22px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.details div{min-width:0}
+.details small{display:block;font-size:12px;color:var(--gold);font-weight:500}
+.details strong{display:block;font-size:15px;font-weight:500;line-height:1.5}
+
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;padding:12px 16px;
+  border-radius:40px;font-family:var(--sans);font-size:15px;line-height:1.35;text-decoration:none;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;touch-action:manipulation;
+  transition:transform .25s ease,background-color .25s ease;
+}
+.btn:active{transform:scale(1.04)}
+.btn:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+.btn svg{width:20px;height:20px;flex:0 0 20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn-gold{position:relative;overflow:hidden;background:linear-gradient(135deg,#F3E5AB 0%,#D4AF37 55%,#AA8024 100%);color:var(--emerald);font-weight:700;box-shadow:0 8px 24px rgba(212,175,55,.28)}
+.btn-gold::after{content:"";position:absolute;top:0;bottom:0;left:0;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:translateX(-120%) skewX(-18deg);animation:shimmer 3.4s ease-in-out infinite;pointer-events:none}
+@keyframes shimmer{0%{transform:translateX(-120%) skewX(-18deg)}55%,100%{transform:translateX(340%) skewX(-18deg)}}
+.btn-ghost{margin-top:12px;background:transparent;border:1px solid var(--line);color:var(--gold-light);font-weight:600}
+
+footer{padding-top:40px}
+.wish{font-family:var(--serif);font-style:italic;font-weight:700;font-size:clamp(25px,7.4vw,34px);line-height:1.35;color:var(--gold-light);margin:22px auto 30px;max-width:460px}
+.sign{font-size:12px;opacity:.55;letter-spacing:.08em}
+
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.visible{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  .snow{display:none}
+  .ball,h1,.btn-gold::after{animation:none !important}
+  .js .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3E5AB"/><stop offset=".55" stop-color="#D4AF37"/><stop offset="1" stop-color="#AA8024"/>
+    </linearGradient>
+    <radialGradient id="ballGold" cx=".35" cy=".3" r=".75">
+      <stop offset="0" stop-color="#FFF8D8"/><stop offset=".45" stop-color="#D4AF37"/><stop offset="1" stop-color="#6E4F0F"/>
+    </radialGradient>
+    <radialGradient id="ballRed" cx=".35" cy=".3" r=".75">
+      <stop offset="0" stop-color="#F4A9A0"/><stop offset=".45" stop-color="#A52A2F"/><stop offset="1" stop-color="#4A0C12"/>
+    </radialGradient>
+    <!-- қошқар мүйіз: левая половина, правая получается отражением -->
+    <g id="horn" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round">
+      <path d="M150 30C140 30 136 10 120 10C108 10 104 24 113 28C120 31 126 23 120 19"/>
+      <path d="M150 30C140 30 136 50 120 50C108 50 104 36 113 32C120 29 126 37 120 41"/>
+      <path d="M108 30C96 30 92 18 82 20C74 22 76 33 83 32C88 31 88 26 85 26"/>
+      <path d="M104 30H12" stroke-width="1" opacity=".7"/>
+    </g>
+    <symbol id="ornament" viewBox="0 0 300 60">
+      <use href="#horn"/>
+      <use href="#horn" transform="matrix(-1 0 0 1 300 0)"/>
+      <path d="M150 20L158 30L150 40L142 30Z" fill="#D4AF37"/>
+      <circle cx="6" cy="30" r="2.5" fill="#D4AF37"/><circle cx="294" cy="30" r="2.5" fill="#D4AF37"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="snow" id="snow" aria-hidden="true"></div>
+
+<main class="page">
+
+  <header class="hero">
+    <div class="decor" aria-hidden="true">
+      <svg viewBox="0 0 400 160"><g fill="none" stroke-linecap="round"><path d="M-8 6l21 15M2 6l18 14M8 6l15 -16M8 6l13 16M18 7l19 -14M18 7l16 14M23 7l16 -13M39 9l13 16M44 9l13 13M55 11l10 15M71 13l10 11M93 18l10 -9M93 18l11 13M104 20l14 -7M120 25l11 -4M126 27l10 -3M137 30l11 -6M142 32l10 -5M154 36l12 -5M165 40l4 9" stroke="#AA8024" stroke-width="1.3"/><path d="M-3 6l14 12M2 6l15 -10M13 7l21 -13M23 7l13 17M29 8l14 -14M29 8l15 18M34 8l9 14M44 9l16 -9M50 10l12 18M55 11l14 -10M60 12l14 14M66 12l16 -13M71 13l17 -11M77 14l10 13M82 16l8 11M87 17l11 -10M87 17l6 16M98 19l14 -8M109 22l13 -9M115 23l11 -8M115 23l7 12M131 28l7 12M137 30l5 15M142 32l7 10M159 38l10 -7M159 38l5 12M170 42l3 9" stroke="#D4AF37" stroke-width="1.3"/><path d="M-8 6l15 -13M-3 6l14 -12M13 7l15 16M34 8l18 -13M39 9l17 -14M50 10l10 -12M60 12l12 -13M66 12l11 13M77 14l14 -7M82 16l15 -7M98 19l8 11M104 20l7 14M109 22l6 15M120 25l6 10M126 27l7 14M131 28l15 -5M148 34l12 -6M148 34l8 12M154 36l3 10M165 40l10 -6M170 42l10 -6" stroke="#E6CC78" stroke-width="1.3"/><path d="M-8 6Q80 6 176 44" stroke="#8A6A1F" stroke-width="2.5"/><path d="M-8 2l14 1M-8 2l-2 18M-0 10l16 -2M11 23l16 -0M11 23l-2 17M14 27l-2 17M17 31l13 1M24 40l14 4M27 44l14 5M27 44l-3 16M32 54l15 3M38 63l-1 12M40 67l13 3M43 72l-4 11M45 77l9 2M47 82l8 3M53 97l11 3M53 97l-4 7M56 107l6 4" stroke="#AA8024" stroke-width="1.3"/><path d="M-4 6l21 -1M-4 6l-3 19M-0 10l2 17M14 27l19 -0M17 31l0 16M21 36l-6 15M30 49l-2 14M32 54l-5 11M49 87l8 3M49 87l-4 10M51 92l-6 10M56 107l-6 7" stroke="#D4AF37" stroke-width="1.3"/><path d="M4 14l17 3M4 14l-4 16M7 18l17 2M7 18l1 16M21 36l13 0M24 40l-0 17M30 49l11 5M35 58l14 3M35 58l-4 14M38 63l10 4M40 67l-2 11M43 72l8 4M45 77l-3 12M47 82l-4 10M51 92l8 3M55 102l7 4M55 102l-3 7" stroke="#E6CC78" stroke-width="1.3"/><path d="M-8 2Q40 50 58 112" stroke="#8A6A1F" stroke-width="2.5"/><path d="M52 24l11 -2M52 24l5 14M57 28l4 14M67 35l1 12M72 38l12 -1M72 38l1 9M77 42l11 -2M86 49l2 7M91 52l0 9M95 56l8 -0M108 66l1 6" stroke="#AA8024" stroke-width="1.3"/><path d="M30 10l16 -2M30 10l5 16M36 14l1 12M41 17l12 -5M47 21l12 -2M47 21l2 10M57 28l9 -4M62 31l10 -1M62 31l0 12M77 42l1 9M82 45l9 -3M82 45l-1 9M91 52l8 -0M95 56l2 9M100 59l0 7M104 63l-0 7" stroke="#D4AF37" stroke-width="1.3"/><path d="M36 14l11 -4M41 17l4 12M67 35l11 -2M86 49l7 -1M100 59l6 0M104 63l7 0M108 66l8 -1" stroke="#E6CC78" stroke-width="1.3"/><path d="M30 10Q78 40 112 70" stroke="#8A6A1F" stroke-width="2.5"/></g><g fill="none" stroke-linecap="round" transform="matrix(-1 0 0 1 400 0)"><path d="M-8 6l21 15M2 6l18 14M8 6l15 -16M8 6l13 16M18 7l19 -14M18 7l16 14M23 7l16 -13M39 9l13 16M44 9l13 13M55 11l10 15M71 13l10 11M93 18l10 -9M93 18l11 13M104 20l14 -7M120 25l11 -4M126 27l10 -3M137 30l11 -6M142 32l10 -5M154 36l12 -5M165 40l4 9" stroke="#AA8024" stroke-width="1.3"/><path d="M-3 6l14 12M2 6l15 -10M13 7l21 -13M23 7l13 17M29 8l14 -14M29 8l15 18M34 8l9 14M44 9l16 -9M50 10l12 18M55 11l14 -10M60 12l14 14M66 12l16 -13M71 13l17 -11M77 14l10 13M82 16l8 11M87 17l11 -10M87 17l6 16M98 19l14 -8M109 22l13 -9M115 23l11 -8M115 23l7 12M131 28l7 12M137 30l5 15M142 32l7 10M159 38l10 -7M159 38l5 12M170 42l3 9" stroke="#D4AF37" stroke-width="1.3"/><path d="M-8 6l15 -13M-3 6l14 -12M13 7l15 16M34 8l18 -13M39 9l17 -14M50 10l10 -12M60 12l12 -13M66 12l11 13M77 14l14 -7M82 16l15 -7M98 19l8 11M104 20l7 14M109 22l6 15M120 25l6 10M126 27l7 14M131 28l15 -5M148 34l12 -6M148 34l8 12M154 36l3 10M165 40l10 -6M170 42l10 -6" stroke="#E6CC78" stroke-width="1.3"/><path d="M-8 6Q80 6 176 44" stroke="#8A6A1F" stroke-width="2.5"/><path d="M-8 2l14 1M-8 2l-2 18M-0 10l16 -2M11 23l16 -0M11 23l-2 17M14 27l-2 17M17 31l13 1M24 40l14 4M27 44l14 5M27 44l-3 16M32 54l15 3M38 63l-1 12M40 67l13 3M43 72l-4 11M45 77l9 2M47 82l8 3M53 97l11 3M53 97l-4 7M56 107l6 4" stroke="#AA8024" stroke-width="1.3"/><path d="M-4 6l21 -1M-4 6l-3 19M-0 10l2 17M14 27l19 -0M17 31l0 16M21 36l-6 15M30 49l-2 14M32 54l-5 11M49 87l8 3M49 87l-4 10M51 92l-6 10M56 107l-6 7" stroke="#D4AF37" stroke-width="1.3"/><path d="M4 14l17 3M4 14l-4 16M7 18l17 2M7 18l1 16M21 36l13 0M24 40l-0 17M30 49l11 5M35 58l14 3M35 58l-4 14M38 63l10 4M40 67l-2 11M43 72l8 4M45 77l-3 12M47 82l-4 10M51 92l8 3M55 102l7 4M55 102l-3 7" stroke="#E6CC78" stroke-width="1.3"/><path d="M-8 2Q40 50 58 112" stroke="#8A6A1F" stroke-width="2.5"/><path d="M52 24l11 -2M52 24l5 14M57 28l4 14M67 35l1 12M72 38l12 -1M72 38l1 9M77 42l11 -2M86 49l2 7M91 52l0 9M95 56l8 -0M108 66l1 6" stroke="#AA8024" stroke-width="1.3"/><path d="M30 10l16 -2M30 10l5 16M36 14l1 12M41 17l12 -5M47 21l12 -2M47 21l2 10M57 28l9 -4M62 31l10 -1M62 31l0 12M77 42l1 9M82 45l9 -3M82 45l-1 9M91 52l8 -0M95 56l2 9M100 59l0 7M104 63l-0 7" stroke="#D4AF37" stroke-width="1.3"/><path d="M36 14l11 -4M41 17l4 12M67 35l11 -2M86 49l7 -1M100 59l6 0M104 63l7 0M108 66l8 -1" stroke="#E6CC78" stroke-width="1.3"/><path d="M30 10Q78 40 112 70" stroke="#8A6A1F" stroke-width="2.5"/></g><g><g class="ball" style="transform-origin:56px 16px"><path d="M56 16V97" stroke="#D4AF37" stroke-width=".9" fill="none"/><rect x="52" y="97" width="8" height="7" rx="1.5" fill="url(#gold)"/><circle cx="56" cy="118" r="15" fill="url(#ballGold)"/><path d="M43.1 118Q56 124.3 68.9 118" stroke="#F3E5AB" stroke-width="1" fill="none" opacity=".75"/></g><g class="ball" style="transform-origin:112px 16px"><path d="M112 16V67" stroke="#D4AF37" stroke-width=".9" fill="none"/><rect x="108" y="67" width="8" height="7" rx="1.5" fill="url(#gold)"/><circle cx="112" cy="84" r="11" fill="url(#ballRed)"/><path d="M102.5 84Q112 88.6 121.5 84" stroke="#F3E5AB" stroke-width="1" fill="none" opacity=".75"/></g><g class="ball" style="transform-origin:290px 16px"><path d="M290 16V81" stroke="#D4AF37" stroke-width=".9" fill="none"/><rect x="286" y="81" width="8" height="7" rx="1.5" fill="url(#gold)"/><circle cx="290" cy="100" r="13" fill="url(#ballRed)"/><path d="M278.8 100Q290 105.5 301.2 100" stroke="#F3E5AB" stroke-width="1" fill="none" opacity=".75"/></g><g class="ball" style="transform-origin:346px 16px"><path d="M346 16V110" stroke="#D4AF37" stroke-width=".9" fill="none"/><rect x="342" y="110" width="8" height="7" rx="1.5" fill="url(#gold)"/><circle cx="346" cy="132" r="16" fill="url(#ballGold)"/><path d="M332.2 132Q346 138.7 359.8 132" stroke="#F3E5AB" stroke-width="1" fill="none" opacity=".75"/></g></g></svg>
+    </div>
+    <svg class="ornament" viewBox="0 0 300 60" aria-hidden="true"><use href="#ornament"/></svg>
+
+    <div class="reveal">
+      <div class="badge">26 ЖЕЛТОҚСАН • 2026</div>
+      <p class="greeting">Құрметті Күнгей көшесінің асыл ханымдары!</p>
+      <h1>Гәп және Жаңа жылдық кездесу</h1>
+    </div>
+
+    <div class="invite reveal">
+      <p>Сіздерді келе жатқан Жаңа жыл мерекесімен шын жүректен құттықтай отырып, дәстүрлі гәп және мерекелік дастарханымыздың қадірлі қонағы болуға шақырамыз!</p>
+      <p>Ескі жылды жақсы көңіл-күймен шығарып салып, әдемі әңгіме-дүкен құрып, Жаңа жылды бірге қарсы алайық. Көңілді кештің сәні болып, ақ дастарханымыздың төрінен табылыңыздар!</p>
+    </div>
+  </header>
+
+  <section class="card reveal" aria-labelledby="timer-title">
+    <h2 id="timer-title">Кездесуге дейін қалған уақыт:</h2>
+    <div class="timer" id="timer">
+      <div class="unit"><span class="num" id="d">00</span><span class="label">Күн</span></div>
+      <div class="unit"><span class="num" id="h">00</span><span class="label">Сағат</span></div>
+      <div class="unit"><span class="num" id="m">00</span><span class="label">Минут</span></div>
+      <div class="unit"><span class="num" id="s">00</span><span class="label">Секунд</span></div>
+    </div>
+    <p class="started" id="started" hidden>Мерекелік кеш басталды!</p>
+  </section>
+
+  <section class="card reveal" aria-labelledby="place-title">
+    <h2 id="place-title">Кездесу орны мен уақыты</h2>
+    <ul class="details">
+      <li>
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></svg></span>
+        <div><small>Күні:</small><strong>26 желтоқсан 2026 жыл</strong></div>
+      </li>
+      <li>
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+        <div><small>Мекенжайы:</small><strong>«Han Orda» мейрамханасы (Жетісай қ.)</strong><strong>Түркістан облысы</strong></div>
+      </li>
+    </ul>
+
+    <a class="btn btn-gold" href="https://2gis.kz/kk/firm/70000001118697618" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+      <span>2ГИС картадан ашу</span>
+    </a>
+    <button class="btn btn-ghost" type="button" id="copy">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4V5a1 1 0 0 1 1-1h10v1"/></svg>
+      <span id="copy-text" aria-live="polite">Мекенжайды көшіру</span>
+    </button>
+  </section>
+
+  <footer class="reveal">
+    <svg class="ornament" viewBox="0 0 300 60" aria-hidden="true"><use href="#ornament"/></svg>
+    <p class="wish">Жаңа жыл құтты болсын! Ақ дастархан басында кездескенше, асыл ханымдар!</p>
+    <p class="sign">Күнгей көшесі • 2026</p>
+  </footer>
+
+</main>
+
+<script>
+(function () {
+  'use strict';
+
+  // Время начала: при необходимости измените только эту строку
+  var EVENT_DATE = '2026-12-26T19:00:00+05:00';
+
+  /* Снег */
+  var snow = document.getElementById('snow');
+  for (var i = 0; i < 28; i++) {
+    var f = document.createElement('span');
+    var size = 2 + Math.random() * 4;
+    var duration = 9 + Math.random() * 11;
+    f.className = 'flake';
+    f.style.width = f.style.height = size + 'px';
+    f.style.left = (Math.random() * 100) + '%';
+    f.style.opacity = (0.25 + Math.random() * 0.45).toFixed(2);
+    f.style.animationDuration = duration + 's';
+    f.style.animationDelay = (-Math.random() * duration) + 's';
+    f.style.setProperty('--drift', (Math.random() * 60 - 30) + 'px');
+    snow.appendChild(f);
+  }
+
+  /* Таймер */
+  var target = new Date(EVENT_DATE).getTime();
+  var timerId = null;
+  function pad(n) { return n < 10 ? '0' + n : String(n); }
+  function tick() {
+    var left = target - Date.now();
+    if (left <= 0) {
+      document.getElementById('timer').hidden = true;
+      document.getElementById('timer-title').hidden = true;
+      document.getElementById('started').hidden = false;
+      clearInterval(timerId);
+      return false;
+    }
+    var t = Math.floor(left / 1000);
+    document.getElementById('d').textContent = pad(Math.floor(t / 86400));
+    document.getElementById('h').textContent = pad(Math.floor(t / 3600) % 24);
+    document.getElementById('m').textContent = pad(Math.floor(t / 60) % 60);
+    document.getElementById('s').textContent = pad(t % 60);
+    return true;
+  }
+  if (tick()) timerId = setInterval(tick, 1000);
+
+  /* Копирование адреса */
+  var button = document.getElementById('copy');
+  var label = document.getElementById('copy-text');
+  var ADDRESS = 'Жетісай қ., Han Orda мейрамханасы';
+  var resetId = null;
+
+  function fallbackCopy() {
+    var area = document.createElement('textarea');
+    area.value = ADDRESS;
+    area.setAttribute('readonly', '');
+    area.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+    document.body.appendChild(area);
+    area.focus();
+    area.select();
+    area.setSelectionRange(0, ADDRESS.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(area);
+    return ok;
+  }
+  function showResult(ok) {
+    label.textContent = ok ? 'Мекенжай көшірілді ✓' : 'Көшіру мүмкін болмады';
+    clearTimeout(resetId);
+    resetId = setTimeout(function () { label.textContent = 'Мекенжайды көшіру'; }, 2000);
+  }
+  button.addEventListener('click', function () {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(ADDRESS).then(
+        function () { showResult(true); },
+        function () { showResult(fallbackCopy()); }
+      );
+    } else {
+      showResult(fallbackCopy());
+    }
+  });
+
+  /* Плавное появление блоков */
+  if ('IntersectionObserver' in window) {
+    document.documentElement.classList.add('js');
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function (el) {
+      observer.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
